@@ -2,6 +2,8 @@
 
 **Offline diagnostics for Minecraft server plugin YAML files.**
 
+![Minecraft Config Doctor preview illustration](docs/preview.svg)
+
 Minecraft Config Doctor scans one YAML file or a directory of plugin configuration files and reports syntax errors, duplicate keys, indentation tabs, trailing whitespace, suspicious secret-like values and other common configuration hygiene issues.
 
 ## Features
