@@ -1,5 +1,7 @@
 # Minecraft Config Doctor
 
+**Project guide:** [https://w1zxt.github.io/minecraft-yaml-check.html](https://w1zxt.github.io/minecraft-yaml-check.html)
+
 **Offline diagnostics for Minecraft server plugin YAML files.**
 
 ![Minecraft Config Doctor preview illustration](docs/preview.svg)
