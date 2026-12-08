@@ -1,0 +1,7 @@
+settings:
+  locale: en
+  debug: false
+  max-home-count: 3
+messages:
+  prefix: "&8[&aServer&8] "
+  no-permission: "&cYou do not have permission."

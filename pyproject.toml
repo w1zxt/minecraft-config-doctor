@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minecraft-config-doctor"
+version = "1.0.0"
+description = "Offline YAML diagnostics for Minecraft server plugin configs"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "w1zxt" }]
+dependencies = ["PyYAML>=6.0.2,<7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3,<9", "pytest-cov>=6,<7"]
+
+[project.scripts]
+mc-config-doctor = "minecraft_config_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["minecraft_config_doctor*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

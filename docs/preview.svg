@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" rx="24" fill="#0b1220"/>
+<rect x="28" y="28" width="944" height="504" rx="18" fill="#111c2f" stroke="#29384f"/>
+<text x="64" y="88" fill="#f3f6fb" font-family="Arial,sans-serif" font-size="30" font-weight="700">Minecraft Config Doctor</text>
+<text x="64" y="122" fill="#9eb0c8" font-family="Arial,sans-serif" font-size="16">Offline YAML diagnostics · preview illustration</text>
+<rect x="64" y="158" width="872" height="72" rx="10" fill="#1d2b42"/>
+<text x="88" y="188" fill="#a9bdd7" font-family="monospace" font-size="15">$ mc-config-doctor ./plugins --json report.json</text>
+<text x="88" y="212" fill="#72dfac" font-family="monospace" font-size="14">Scanning YAML files locally…</text>
+<g font-family="monospace" font-size="16">
+<text x="88" y="288" fill="#ff7373">ERROR</text><text x="180" y="288" fill="#eaf0f8">DUPLICATE_KEY</text><text x="390" y="288" fill="#9eb0c8">plugins/shop/config.yml:18</text>
+<text x="88" y="340" fill="#f5c46b">WARN </text><text x="180" y="340" fill="#eaf0f8">TRAILING_WS</text><text x="390" y="340" fill="#9eb0c8">plugins/shop/config.yml:24</text>
+<text x="88" y="392" fill="#72dfac">OK   </text><text x="180" y="392" fill="#eaf0f8">essentials/config.yml</text>
+</g>
+<rect x="64" y="438" width="872" height="58" rx="10" fill="#3a2028"/>
+<text x="88" y="474" fill="#ff9292" font-family="Arial,sans-serif" font-size="20" font-weight="700">3 files scanned · 1 error · 1 warning</text>
+</svg>
